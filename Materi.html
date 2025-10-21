@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web saya</title>
+  <style>
+    body {
+      background-image: url(https://i.pinimg.com/1200x/a9/63/aa/a963aa4ef80171cc6ee48dae1f8a9981.jpg);
+      background-size: 1600px;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+    }
+  </style>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 700px; margin: auto; line-height: 1.6; }
+    #header { text-align: center; background: lightblue; padding: 20px; border-radius: 10px; }
+    #content {background-color: azure; padding: 20px; border-radius: 10px; }
+    nav { margin-top: 10px; }
+    nav a { margin: 0 10px; text-decoration: none; color: darkblue; }
+    #footer { margin-top: 30px; text-align: center; font-size: 14px; color: gray; }
+    form { margin-top: 20px; }
+    input, textarea { width: 100%; padding: 8px; margin: 5px 0; }
+  </style>
+</head>
+<body>
+
+<div>
+  <div id="header">
+    <h1>Materi</h1>
+    <nav>
+      <a href="basis data.html">| Beranda</a> |
+        <a href="Materi.html">Materi</a> |
+    </nav>
+  </div>
+  <div id="content">
+  <div class="post">
+    <h2>Apa Itu Normalisasi?</h2>
+    <p>Normalisasi adalah serangkaian aturan atau tahapan yang bertujuan untuk mengeliminasi redundansi data dan memastikan data disimpan dengan cara yang efisien dan konsisten. 
+      Proses normalisasi terdiri dari beberapa bentuk normal (normal forms), dari 1NF (First Normal Form) hingga 5NF (Fifth Normal Form), meskipun yang paling umum digunakan adalah hingga 3NF (Third Normal Form).</p>
+      <ol>
+        <li>First Normal Form (1NF): Setiap kolom dalam tabel harus memiliki nilai atomik, artinya tidak boleh ada kolom dengan nilai yang dapat dipecah menjadi beberapa bagian.</li>
+        <li>Second Normal Form (2NF): Sudah memenuhi 1NF, dan semua atribut bukan kunci utama harus bergantung sepenuhnya pada kunci utama.</li>
+        <li>Third Normal Form (3NF): Sudah memenuhi 2NF, dan semua atribut bukan kunci utama harus bergantung hanya pada kunci utama, bukan pada atribut bukan kunci lainnya.</li>
+      </ol>
+  </div>
+
+  <div class="post">
+    <h2>Pentingnya Normalisasi dalam ERD</h2>
+    <ol>
+      <li>Mengurangi Redundansi Data Dengan normalisasi, data yang redundan atau duplikat dapat dikurangi secara signifikan. 
+        Hal ini berarti bahwa informasi yang sama tidak perlu disimpan di lebih dari satu tempat. 
+        Sebagai contoh, dalam sebuah sistem manajemen sekolah, informasi tentang siswa hanya perlu disimpan sekali dalam tabel siswa, dan tidak perlu diduplikasi dalam tabel lain.</li>
+      <li>Memastikan Integritas Data Normalisasi membantu menjaga integritas data dengan memastikan bahwa setiap bagian data hanya disimpan sekali. 
+        Ini mengurangi risiko inkonsistensi data yang dapat terjadi jika data yang sama diperbarui di beberapa tempat. 
+        Sebagai contoh, jika alamat seorang siswa berubah, perubahan tersebut hanya perlu dilakukan di satu tempat.</li>
+      <li>Mempermudah Pemeliharaan Data Dengan data yang terorganisir dengan baik, pemeliharaan data menjadi lebih mudah. 
+        Proses seperti pembaruan, penghapusan, dan penambahan data dapat dilakukan dengan lebih efisien dan dengan risiko kesalahan yang lebih kecil.</li>
+      <li>Meningkatkan Kinerja Basis Data Basis data yang ternormalisasi cenderung memiliki kinerja yang lebih baik karena struktur tabel yang lebih sederhana dan kueri yang lebih efisien. 
+        Ini karena sistem basis data tidak perlu mencari dan menggabungkan data yang tersebar di banyak tempat.</li>
+      <li>Meningkatkan Fleksibilitas Desain Basis Data Normalisasi membantu dalam merancang basis data yang lebih fleksibel. 
+        Ketika ada perubahan dalam persyaratan bisnis, basis data yang ternormalisasi lebih mudah diubah dan diperluas tanpa harus melakukan perubahan besar pada struktur yang ada.</li>
+    </ol>
+  </div>
+
+  <div class="post">
+  <h2>Implementasi Normalisasi dalam ERD</h2>
+  <p>Untuk mengimplementasikan normalisasi dalam ERD, kita perlu mengikuti langkah-langkah berikut:</p>
+  <ol>
+    <li>Identifikasi Entitas dan Atributnya Langkah pertama adalah mengidentifikasi semua entitas yang relevan dan atribut-atribut yang melekat pada setiap entitas.</li>
+    <li>Tentukan Kunci Utama Pilih atribut yang akan menjadi kunci utama untuk setiap entitas. Kunci utama adalah atribut yang unik untuk setiap entitas.</li>
+    <li>Pecah Tabel yang Mengandung Redundansi Jika ada tabel yang mengandung redundansi data, pecah tabel tersebut menjadi beberapa tabel yang lebih kecil sesuai dengan aturan normalisasi.</li>
+    <li>Tetapkan Hubungan Antar Entitas Gunakan ERD untuk menggambarkan hubungan antar entitas yang telah ternormalisasi.</li>
+  </ol>
+  </div>
+  
+  <div class="post">
+    <h2>Kesimpulan</h2>
+    <p>Normalisasi dalam ERD sangat penting untuk memastikan bahwa basis data yang dirancang efisien, bebas dari redundansi, dan mudah di-maintenance. 
+      Dengan menerapkan normalisasi, kita dapat menciptakan basis data yang lebih handal, konsisten, dan mampu mendukung kebutuhan bisnis yang dinamis. 
+      Oleh karena itu, memahami dan menerapkan normalisasi adalah keterampilan esensial bagi setiap desainer basis data.</p>
+  </div>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/Wv1CEXYaGqI?si=0B4gpUdDNjQqcY-y" 
+title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+</body>
+</html>
